@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0029-divide-two-integers) |
 | [0507-perfect-number](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0507-perfect-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/ShrujalPanat/leetcode-problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -26,11 +27,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0013-roman-to-integer) |
 ## String
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0013-roman-to-integer) |
 | [0058-length-of-last-word](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0058-length-of-last-word) |
 | [0344-reverse-string](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0344-reverse-string) |
 | [0709-to-lower-case](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0709-to-lower-case) |
