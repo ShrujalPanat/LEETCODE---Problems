@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0014-longest-common-prefix) |
+| [0506-relative-ranks](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0506-relative-ranks) |
 ## Trie
 |  |
 | ------- |
@@ -85,4 +86,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0021-merge-two-sorted-lists) |
+## Sorting
+|  |
+| ------- |
+| [0506-relative-ranks](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0506-relative-ranks) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0506-relative-ranks](https://github.com/ShrujalPanat/leetcode-problems/tree/master/0506-relative-ranks) |
 <!---LeetCode Topics End-->
